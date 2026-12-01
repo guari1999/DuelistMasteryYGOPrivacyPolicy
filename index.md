@@ -1,7 +1,7 @@
 Privacy Policy – Duelist Mastery YGO
 Last updated: November 17, 2026
 
-This Privacy Policy explains how Duelist Mastery YGO ("the App") handles user data. The App is developed, maintained, and controlled (Data Controller) by Luca Guarino, based in Italy.
+This Privacy Policy explains how Duelist Mastery Retro YGO ("the App") handles user data. The App is developed, maintained, and controlled (Data Controller) by Luca Guarino, based in Italy.
 
 For any privacy-related inquiries, you can contact us at: rulingmastery@gmail.com.
 
