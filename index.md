@@ -53,8 +53,6 @@ Users in the European Economic Area (EEA) and the UK have specific rights regard
 
 Deleting Local Data: Clear the App's cache/storage in Android settings or uninstall the App to permanently remove all local data.
 
-Managing Google Data: Use the Google "My Activity" or Google Play Games dashboard to manage or delete data stored on Google's servers.
-
 Ad Preferences: Reset your Advertising ID in your device’s Google settings or update your consent inside the App.
 
 7. Security
